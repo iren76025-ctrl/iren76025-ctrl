@@ -1,8 +1,8 @@
 # Hi there, I'm Iryna Myrna 👋
 
-### Aspiring Junior Data Analyst
+###  Junior Data Analyst
 
-I am a beginner data analyst. I do not have work experience in this field yet. My practice comes from the Data B course, where I worked with educational datasets: cleaned data, calculated metrics, and built dashboards.
+I am a beginner data analyst.  My practice comes from the Data B course, where I worked with educational datasets: cleaned data, calculated metrics, and built dashboards.
 
 ---
 
@@ -15,7 +15,7 @@ I am a beginner data analyst. I do not have work experience in this field yet. M
 
 These are training projects, not analyses for a real company.
 
-A longer map of each assignment to the skill it shows is in [SKILLS.md](SKILLS.md).
+
 
 ---
 
@@ -40,7 +40,7 @@ A longer map of each assignment to the skill it shows is in [SKILLS.md](SKILLS.m
 * Google Sheets
 * Tableau
 
-I plan to start Power BI in December. It is not a skill I use yet.
+
 
 ---
 
@@ -53,7 +53,6 @@ I plan to start Power BI in December. It is not a skill I use yet.
 
 ### Let's connect
 
-* **LinkedIn:** [Iryna Myrna](https://www.linkedin.com/in/YOUR_PROFILE)
-* **Telegram:** [@YOUR_TELEGRAM](https://t.me/YOUR_TELEGRAM)
-* **Tableau Public:** [Portfolio](https://public.tableau.com/app/profile/YOUR_PROFILE)
-* **Email:** YOUR_EMAIL@gmail.com
+* **LinkedIn:** [Iryna Myrna](https://www.linkedin.com/in/iryna-myrna-561008190/)
+* **Tableau Public: [Iryna Myrna](https://public.tableau.com/app/profile/iryna.myrna/vizzes)
+* **Email:** iren76025@gmail.com
